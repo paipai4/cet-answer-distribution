@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+data/
+*.db
+*.sqlite
+*.sqlite3
+CET-Practice/
+*.zip
+.DS_Store
+Thumbs.db
+
+# 逐题答案明细与完整答案序列只在本机生成，不随仓库发布
+output/mcq_questions.csv
+output/cloze_questions.csv
+output/matching_questions.csv
+output/table24_answer_sequences.csv
+output/四六级答案分布统计.xlsx
