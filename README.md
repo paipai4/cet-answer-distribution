@@ -4,7 +4,8 @@
 
 **结论先说：没有全局字母偏好；真正稳定的规律是“每套内部调平”和“避免连续两题同字母”。**
 
-- 📄 [完整图文报告](output/report.html)
+- 🌐 [在线报告（GitHub Pages）](https://paipai4.github.io/cet-answer-distribution/)
+- 📄 [完整图文报告（仓库内 HTML）](output/report.html)
 - 📊 [Excel 统计工作簿](output/cet-answer-distribution.xlsx)
 - 🖼️ 图表：[fig00–fig09](output/)（PNG，170 dpi）
 - 🧮 复现代码：[`analyze.py`](analyze.py)、[`build_report.py`](build_report.py)、[`build_workbook.py`](build_workbook.py)
